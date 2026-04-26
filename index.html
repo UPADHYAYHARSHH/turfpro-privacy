@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TurfPro</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green-dark: #1a3d2b;
+      --green-mid: #2D6A4F;
+      --green-light: #52b788;
+      --green-pale: #d8f3dc;
+      --cream: #faf8f4;
+      --text: #1c2b22;
+      --text-muted: #5a7060;
+      --border: #c8e6d0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--green-dark);
+      padding: 56px 24px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 30% 50%, rgba(82,183,136,0.18) 0%, transparent 60%),
+                  radial-gradient(ellipse at 80% 20%, rgba(45,106,79,0.4) 0%, transparent 50%);
+    }
+
+    .header-inner { position: relative; z-index: 1; }
+
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 100px;
+      padding: 8px 20px 8px 10px;
+      margin-bottom: 28px;
+    }
+
+    .logo-icon {
+      width: 32px;
+      height: 32px;
+      background: var(--green-light);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .logo-name {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      color: #fff;
+      font-size: 15px;
+      letter-spacing: 0.5px;
+    }
+
+    header h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(32px, 6vw, 52px);
+      color: #fff;
+      font-weight: 400;
+      letter-spacing: -0.5px;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    header h1 em {
+      font-style: italic;
+      color: var(--green-light);
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .meta-pill {
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 100px;
+      padding: 5px 16px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.75);
+      font-weight: 500;
+    }
+
+    /* LAYOUT */
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+
+    /* TOC */
+    .toc {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 56px;
+    }
+
+    .toc-title {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--green-mid);
+      margin-bottom: 16px;
+    }
+
+    .toc ol {
+      list-style: none;
+      counter-reset: toc;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 24px;
+    }
+
+    @media (max-width: 520px) {
+      .toc ol { grid-template-columns: 1fr; }
+    }
+
+    .toc li {
+      counter-increment: toc;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .toc li::before {
+      content: counter(toc, decimal-leading-zero);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--green-light);
+      min-width: 22px;
+    }
+
+    .toc a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .toc a:hover { color: var(--green-mid); }
+
+    /* SECTIONS */
+    .section {
+      margin-bottom: 52px;
+      scroll-margin-top: 24px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .section-num {
+      min-width: 40px;
+      height: 40px;
+      background: var(--green-pale);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--green-mid);
+      margin-top: 4px;
+    }
+
+    .section h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 24px;
+      font-weight: 400;
+      color: var(--green-dark);
+      line-height: 1.3;
+    }
+
+    .section p {
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      font-size: 15.5px;
+    }
+
+    .section p:last-child { margin-bottom: 0; }
+
+    /* CARDS */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 18px 0;
+    }
+
+    .data-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .card-icon {
+      font-size: 20px;
+      margin-top: 1px;
+    }
+
+    .card-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    .card-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* PARTNERS LIST */
+    .partner-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0;
+    }
+
+    .partner-tag {
+      background: var(--green-pale);
+      color: var(--green-dark);
+      border-radius: 100px;
+      padding: 5px 14px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    /* HIGHLIGHT BOX */
+    .highlight {
+      background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 100%);
+      border-radius: 14px;
+      padding: 24px 28px;
+      color: #fff;
+      margin: 20px 0;
+    }
+
+    .highlight p {
+      color: rgba(255,255,255,0.85) !important;
+      font-size: 15px;
+    }
+
+    .highlight strong { color: #fff; }
+
+    /* RIGHTS LIST */
+    .rights-list {
+      list-style: none;
+      margin: 16px 0;
+    }
+
+    .rights-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    .rights-list li:last-child { border-bottom: none; }
+
+    .rights-list .check {
+      color: var(--green-light);
+      font-weight: 700;
+      font-size: 16px;
+      margin-top: 1px;
+    }
+
+    /* DIVIDER */
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 52px 0;
+    }
+
+    /* CONTACT CARD */
+    .contact-card {
+      background: var(--green-dark);
+      border-radius: 20px;
+      padding: 36px 32px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .contact-card h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 26px;
+      font-weight: 400;
+      margin-bottom: 10px;
+    }
+
+    .contact-card p {
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 20px;
+      font-size: 15px;
+    }
+
+    .contact-email {
+      display: inline-block;
+      background: var(--green-light);
+      color: var(--green-dark);
+      font-weight: 600;
+      padding: 12px 28px;
+      border-radius: 100px;
+      text-decoration: none;
+      font-size: 15px;
+      transition: opacity 0.2s;
+    }
+
+    .contact-email:hover { opacity: 0.85; }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="logo-badge">
+      <div class="logo-icon">🏏</div>
+      <span class="logo-name">TurfPro</span>
+    </div>
+    <h1>Privacy <em>Policy</em></h1>
+    <div class="header-meta">
+      <span class="meta-pill">📅 Effective: April 26, 2025</span>
+      <span class="meta-pill">📍 India</span>
+      <span class="meta-pill">🔒 GDPR-aligned</span>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN -->
+<div class="container">
+
+  <!-- INTRO -->
+  <div class="section">
+    <p>Welcome to <strong>TurfPro</strong>, a box cricket venue booking app built and operated by <strong>Harsh Upadhyay</strong>. This Privacy Policy explains how we collect, use, and protect your personal information when you use our mobile application. By using TurfPro, you agree to the practices described in this policy.</p>
+    <p>If you have any questions, you can reach us at <strong>upadhyayh920@gmail.com</strong> at any time.</p>
+  </div>
+
+  <!-- TABLE OF CONTENTS -->
+  <div class="toc">
+    <div class="toc-title">Contents</div>
+    <ol>
+      <li><a href="#collect">Information We Collect</a></li>
+      <li><a href="#use">How We Use Your Data</a></li>
+      <li><a href="#share">Third-Party Services</a></li>
+      <li><a href="#location">Location Data</a></li>
+      <li><a href="#payments">Payment Information</a></li>
+      <li><a href="#storage">Data Storage & Security</a></li>
+      <li><a href="#rights">Your Rights</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#changes">Policy Changes</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </div>
+
+  <!-- 1. COLLECT -->
+  <div class="section" id="collect">
+    <div class="section-header">
+      <div class="section-num">01</div>
+      <h2>Information We Collect</h2>
+    </div>
+    <p>We collect only the information necessary to provide you with a seamless venue booking experience. Here is what we collect and why:</p>
+    <div class="card-grid">
+      <div class="data-card">
+        <div class="card-icon">📱</div>
+        <div>
+          <div class="card-label">Phone Number</div>
+          <div class="card-desc">Used for OTP-based login and account identification.</div>
+        </div>
+      </div>
+      <div class="data-card">
+        <div class="card-icon">👤</div>
+        <div>
+          <div class="card-label">Name & Profile</div>
+          <div class="card-desc">Your display name, date of birth, and optional profile photo.</div>
+        </div>
+      </div>
+      <div class="data-card">
+        <div class="card-icon">📍</div>
+        <div>
+          <div class="card-label">Location</div>
+          <div class="card-desc">Used to show nearby cricket grounds in your city.</div>
+        </div>
+      </div>
+      <div class="data-card">
+        <div class="card-icon">💳</div>
+        <div>
+          <div class="card-label">Payment Data</div>
+          <div class="card-desc">Processed securely via Razorpay. We never store card details.</div>
+        </div>
+      </div>
+      <div class="data-card">
+        <div class="card-icon">📅</div>
+        <div>
+          <div class="card-label">Booking History</div>
+          <div class="card-desc">Slot bookings you make, including date, time, and venue.</div>
+        </div>
+      </div>
+      <div class="data-card">
+        <div class="card-icon">📊</div>
+        <div>
+          <div class="card-label">App Usage Data</div>
+          <div class="card-desc">Crash logs and analytics to improve app performance.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. USE -->
+  <div class="section" id="use">
+    <div class="section-header">
+      <div class="section-num">02</div>
+      <h2>How We Use Your Data</h2>
+    </div>
+    <p>Your data is used strictly to operate and improve TurfPro. Specifically, we use it to:</p>
+    <ul class="rights-list">
+      <li><span class="check">→</span> Verify your identity via OTP and manage your account</li>
+      <li><span class="check">→</span> Show you available cricket grounds near your location</li>
+      <li><span class="check">→</span> Process and confirm your slot bookings</li>
+      <li><span class="check">→</span> Enable split payment features with your teammates</li>
+      <li><span class="check">→</span> Send booking confirmation notifications and reminders</li>
+      <li><span class="check">→</span> Award and track your loyalty points</li>
+      <li><span class="check">→</span> Analyse crash reports to fix bugs and improve stability</li>
+      <li><span class="check">→</span> Comply with legal obligations where applicable</li>
+    </ul>
+    <p>We do <strong>not</strong> sell your personal data to any third party, and we do not use your data for advertising purposes.</p>
+  </div>
+
+  <!-- 3. SHARE -->
+  <div class="section" id="share">
+    <div class="section-header">
+      <div class="section-num">03</div>
+      <h2>Third-Party Services</h2>
+    </div>
+    <p>TurfPro integrates with trusted third-party services to deliver its features. Each of these has their own privacy policies:</p>
+    <div class="partner-list">
+      <span class="partner-tag">🔥 Firebase (Google)</span>
+      <span class="partner-tag">📊 Firebase Analytics</span>
+      <span class="partner-tag">🐛 Firebase Crashlytics</span>
+      <span class="partner-tag">⚙️ Firebase Remote Config</span>
+      <span class="partner-tag">🗄️ Supabase</span>
+      <span class="partner-tag">💳 Razorpay</span>
+      <span class="partner-tag">🗺️ Google Maps</span>
+      <span class="partner-tag">🌤️ Open-Meteo</span>
+    </div>
+    <p>These services may collect device identifiers, IP addresses, and usage patterns as part of their normal operation. We encourage you to review their respective privacy policies for full details.</p>
+  </div>
+
+  <!-- 4. LOCATION -->
+  <div class="section" id="location">
+    <div class="section-header">
+      <div class="section-num">04</div>
+      <h2>Location Data</h2>
+    </div>
+    <div class="highlight">
+      <p><strong>We request location permission to show you cricket grounds near you.</strong> Your location is used only within the app to filter and sort venues by proximity. We do not track your location in the background, and we do not store your precise GPS coordinates on our servers.</p>
+    </div>
+    <p>You can deny location permission at any time from your device settings. If denied, you can still use the app by manually selecting your city from the search screen.</p>
+  </div>
+
+  <!-- 5. PAYMENTS -->
+  <div class="section" id="payments">
+    <div class="section-header">
+      <div class="section-num">05</div>
+      <h2>Payment Information</h2>
+    </div>
+    <p>All payment transactions in TurfPro are processed by <strong>Razorpay</strong>, a PCI DSS-compliant payment gateway. We do not collect, store, or have access to your credit card numbers, debit card details, UPI PINs, or net banking credentials.</p>
+    <p>What we do store is your booking amount, payment status (success/failure), and the Razorpay order ID — purely to maintain your booking record and generate your ticket.</p>
+    <p>For split payments, your name and the payment amount split is shared only with your chosen teammates within the app — never externally.</p>
+  </div>
+
+  <!-- 6. STORAGE -->
+  <div class="section" id="storage">
+    <div class="section-header">
+      <div class="section-num">06</div>
+      <h2>Data Storage & Security</h2>
+    </div>
+    <p>Your data is stored securely on <strong>Supabase</strong> servers with encrypted connections (HTTPS/TLS). We implement Row-Level Security (RLS) policies on our database to ensure that users can only access their own data.</p>
+    <p>We retain your account data for as long as you maintain an active account on TurfPro. Booking history is retained for a period of 2 years for record-keeping purposes. You may request deletion of your account and associated data at any time by contacting us.</p>
+    <p>While we take all reasonable steps to protect your data, no method of transmission over the internet is 100% secure. We encourage you to use a strong, unique phone number and keep your OTP private.</p>
+  </div>
+
+  <!-- 7. RIGHTS -->
+  <div class="section" id="rights">
+    <div class="section-header">
+      <div class="section-num">07</div>
+      <h2>Your Rights</h2>
+    </div>
+    <p>You have the following rights regarding your personal data:</p>
+    <ul class="rights-list">
+      <li><span class="check">✓</span><div><strong>Access</strong> — You can request a copy of the personal data we hold about you.</div></li>
+      <li><span class="check">✓</span><div><strong>Correction</strong> — You can update your profile information directly in the app at any time.</div></li>
+      <li><span class="check">✓</span><div><strong>Deletion</strong> — You can request deletion of your account and all associated data by emailing us.</div></li>
+      <li><span class="check">✓</span><div><strong>Opt-out of Analytics</strong> — You can disable analytics tracking from your device settings.</div></li>
+      <li><span class="check">✓</span><div><strong>Data Portability</strong> — You may request an export of your booking history in a readable format.</div></li>
+    </ul>
+    <p>To exercise any of these rights, contact us at <strong>upadhyayh920@gmail.com</strong>. We will respond within 30 days.</p>
+  </div>
+
+  <!-- 8. CHILDREN -->
+  <div class="section" id="children">
+    <div class="section-header">
+      <div class="section-num">08</div>
+      <h2>Children's Privacy</h2>
+    </div>
+    <p>TurfPro is not intended for use by children under the age of 13. We do not knowingly collect personal data from children. If you are a parent or guardian and believe your child has provided us with personal information, please contact us immediately at <strong>upadhyayh920@gmail.com</strong> and we will take steps to remove that information.</p>
+  </div>
+
+  <!-- 9. CHANGES -->
+  <div class="section" id="changes">
+    <div class="section-header">
+      <div class="section-num">09</div>
+      <h2>Policy Changes</h2>
+    </div>
+    <p>We may update this Privacy Policy from time to time to reflect changes in our app or legal requirements. When we do, we will update the effective date at the top of this page and notify you within the app if the changes are significant.</p>
+    <p>Continuing to use TurfPro after any changes constitutes your acceptance of the updated policy. We encourage you to review this page periodically.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- 10. CONTACT -->
+  <div class="section" id="contact">
+    <div class="contact-card">
+      <h3>Questions? We're here.</h3>
+      <p>If you have any questions about this Privacy Policy or how your data is handled, reach out directly to Harsh — the developer behind TurfPro.</p>
+      <a class="contact-email" href="mailto:upadhyayh920@gmail.com">upadhyayh920@gmail.com</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 TurfPro by Harsh Upadhyay · All rights reserved</p>
+  <p style="margin-top:6px">Last updated: April 26, 2025</p>
+</footer>
+
+</body>
+</html>
